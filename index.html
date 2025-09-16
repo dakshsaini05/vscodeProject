@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>VSCODE</title>
+    <style>
+      .bgImage {
+        background-image: url(/Projects/vscodeProject/logo.png);
+        background-size: cover;
+      }
+    </style>
+  </head>
+  <body class="text-gray-300 h-screen overflow-hidden">
+    <header class="bg-neutral-900 flex justify-between h-[5vh] p-5 border-b-1">
+      <div class="start flex gap-4 items-center">
+        <img src="logo-2.png" class="h[4vh] w-[6vw] bg-cover">
+        <!-- <div class="bgImage"></div> -->
+        <p class="hover:bg-neutral-700 rounded-md">File</p>
+        <p class="hover:bg-neutral-700 rounded-md">Edit</p>
+        <p class="hover:bg-neutral-700 rounded-md">Selection</p>
+        <p class="hover:bg-neutral-700 rounded-md">View</p>
+        <p class="hover:bg-neutral-700 rounded-md">Go</p>
+        <p class="hover:bg-neutral-700 rounded-md">...</p>
+      </div>
+      <div class="mid flex gap-4 justify-center items-center">
+        <div class="arrow flex gap-3">
+          <i class="fa-solid fa-arrow-left"></i>
+          <i class="fa-solid fa-arrow-right"></i>
+        </div>
+        <input
+          type="text" placeholder="HTML"
+          class="text-center border-2 border-neutral-500 rounded-md focus:outline-none w-[35vw]"
+        />
+      </div>
+      <div class="end font-md flex gap-6 items-center">
+        <div class="endOne flex items-center gap-3">
+          <i class="fa-solid fa-image"></i>
+          <i class="fa-solid fa-image"></i>
+          <i class="fa-solid fa-image"></i>
+          <i class="fa-solid fa-image"></i>
+        </div>
+        <div class="endTwo flex gap-6 items-center">
+          <p><i class="fa-solid fa-window-minimize"></i></p>
+          <p><i class="fa-regular fa-square"></i></p>
+          <p><i class="fa-solid fa-xmark"></i></p>
+        </div>
+      </div>
+    </header>
+
+    <main class="h-[91vh]">
+      <div class="main-content flex h-[90vh]">
+        <!-- main right -->
+        <div
+          class="bg-neutral-900 w-4/100 h-[91vh] flex flex-col p-2 mb-[2.5rem] justify-between"
+        >
+          <!-- upper icons -->
+          <div>
+            <ul class="flex flex-col items-center gap-5 text-2xl">
+              <li><i class="fa-solid fa-file"></i></li>
+              <li><i class="fa-solid fa-magnifying-glass"></i></li>
+              <li><i class="fa-solid fa-code-branch"></i></li>
+              <li><i class="fa-solid fa-play"></i></li>
+              <li><i class="fa-brands fa-python"></i></li>
+              <li><i class="fa-solid fa-bolt"></i></li>
+            </ul>
+          </div>
+          <!-- lower icons -->
+          <div>
+            <ul class="flex flex-col items-center gap-5 text-2xl">
+              <li><i class="fa-regular fa-circle-user"></i></li>
+              <li><i class="fa-solid fa-gear"></i></li>
+            </ul>
+          </div>
+        </div>
+        <!-- main left -->
+        <div class="flex flex-col w-96/100">
+          <div class="bg-neutral-900 h-5/100">
+            <div>
+              <div class="bg-neutral-800 flex items-center p-2 gap-2 h-10 w-35 hover:bg-neutral-700">
+                <i class="text-orange-500 fa-solid fa-laptop-code"></i>
+                <p>Welcome</p>
+                <i class="fa-solid fa-xmark"></i>
+              </div>
+            </div>
+          </div>
+          <!-- main middle second -->
+          <div class="bg-neutral-800 h-[86.5vh] flex">
+            <!-- middle one -->
+            <div class="h-screen w-50/100 flex flex-col items-center pt-30">
+              <!-- heading -->
+              <p class="text-5xl mb-4">Visual Studio Code</p>
+              <p class="text-neutral-400 text-3xl w-[25vw]">Editing evolved</p>
+              <!-- Blue section -->
+              <div class="w-[25vw] mt-5 text-blue-500 mb-3">
+                <p class="text-white text-2xl mb-3">Start</p>
+                <div class="flex gap-2 items-center mb-3">
+                  <i class="fa-regular fa-file"></i>
+                  <p>New File...</p>
+                </div>
+                <div class="flex gap-2 items-center mb-3">
+                  <i class="fa-regular fa-file"></i>
+                  <p>Open File...</p>
+                </div>
+                <div class="flex gap-2 items-center mb-3">
+                  <i class="fa-solid fa-folder-open"></i>
+                  <p>Open Folder...</p>
+                </div>
+                <div class="flex gap-2 items-center mb-3">
+                  <i class="fa-solid fa-code-branch"></i>
+                  <p>Clone Git Repository...</p>
+                </div>
+                <div class="flex gap-2 items-center mb-3">
+                  <i class="fa-solid fa-code"></i>
+                  <p>Connect to...</p>
+                </div>
+              </div>
+              <!-- bottom section -->
+              <div class="w-[25vw]">
+                <p class="text-xl mb-2">Recent</p>
+                <p class="text-md">
+                  You have no recent folder,
+                  <span class="text-md text-blue-500">open a folder</span> to
+                  start
+                </p>
+              </div>
+            </div>
+            <!-- middle second -->
+            <div class="h-screen w-50/100 flex flex-col items-center pt-60">
+              <p class="text-3xl w-[30vw] mb-4">Walkthroughs</p>
+              <!-- box 1 -->
+              <div class="bg-neutral-700 w-[30vw] h-[9vh] rounded-md p-2 mb-3">
+                <p class="font-bold">Get started with VS Code</p>
+                <p class="text-sm">
+                  Customize the editor, learn the basics, and start coding
+                </p>
+              </div>
+              <!-- box 2 -->
+              <div
+                class="flex gap-2 bg-neutral-700 w-[30vw] h-[5vh] rounded-md p-2 mb-3"
+              >
+                <div>
+                  <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Learn the fundamentals</p>
+                </div>
+              </div>
+              <!-- box 3 -->
+              <div
+                class="flex gap-2 bg-neutral-700 w-[30vw] h-[5vh] rounded-md p-2 mb-3"
+              >
+                <div>
+                  <i class="fa-brands fa-github-alt"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Github Copilot</p>
+                </div>
+              </div>
+              <!-- box 4 -->
+              <div
+                class="flex gap-2 bg-neutral-700 w-[30vw] h-[5vh] rounded-md p-2 mb-3"
+              >
+                <div>
+                  <i class="fa-brands fa-java"></i>
+                </div>
+                <div>
+                  <p class="font-bold">Get Started with Java Development</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="bg-blue-400 h-[4vh] flex items-center gap-3">
+      <div class="bg-green-500 w-4/100 h-[4vh] flex justify-center pt-2">
+        <i class="fa-solid fa-code"></i>
+      </div>
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-code-branch"></i>
+        <p>main</p>
+      </div>
+      <i class="fa-regular fa-circle-xmark"></i>
+      <p>0</p>
+      <i class="fa-solid fa-triangle-exclamation"></i>
+      <p>0</p>
+    </footer>
+  </body>
+</html>
